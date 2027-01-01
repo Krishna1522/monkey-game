@@ -34,3 +34,7 @@ An early learning project. Hitboxes, game-over presentation, and a dedicated res
 ## What I learned
 
 Sprite animation, event handling, game-state transitions, collision detection and spawning objects.
+
+## Repository consolidation
+
+The files in the original [`Monkey-Go-Happy-1`](https://github.com/Krishna1522/Monkey-Go-Happy-1) ZIP archive were verified byte-for-byte against this repository's game files. Keep this repository as the canonical source; the original ZIP and its Git history are preserved.
